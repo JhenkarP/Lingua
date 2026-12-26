@@ -1,6 +1,11 @@
 # Core web framework
 fastapi
 uvicorn
+websockets
+
+# Chat history storage (PostgreSQL)
+sqlalchemy
+psycopg2-binary
 
 # Translation models
 transformers

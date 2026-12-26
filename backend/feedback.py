@@ -4,8 +4,7 @@ from transformers import pipeline
 import requests
 from langdetect import detect
 
-# You insisted on hard-coding. Replace with a new key ASAP.
-GEMINI_API_KEY = "AIzaSyCPhUfGNeUQVUBrvxr4YDzZD7pfR6kMiAw"
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 
 LANGUAGES = {
     "Hindi": "hin_Deva",
